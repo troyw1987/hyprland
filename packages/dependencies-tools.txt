@@ -21,3 +21,4 @@ pnpm
 npm
 blueman
 pipewire-jack
+cargo

@@ -2,7 +2,7 @@ hyprland
 qt5-wayland
 qt6-wayland
 swaync
-polkit-gnome
+hyprpolkitagent
 xdg-desktop-portal-hyprland
 xdg-desktop-portal-gtk
 xdg-user-dirs
@@ -38,8 +38,8 @@ nemo-preview
 ffmpegthumbnailer
 poppler-glib
 webp-pixbuf-loader
-lobgsf
-lxappearance
+libgsf
+nwg-look
 xfce4-settings
 pipewire
 pipewire-pulse
@@ -66,7 +66,7 @@ noto-fonts
 noto-fonts-cjk
 noto-fonts-emoji
 noto-fonts-extra
-noto-fonts-nerd
+ttf-noto-nerd
 ttf-nerd-fonts-symbols
 ttf-nerd-fonts-symbols-common
 ttf-vista-fonts
